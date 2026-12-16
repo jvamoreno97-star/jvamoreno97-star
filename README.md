@@ -64,7 +64,3 @@ Combino mi experiencia en **diagnóstico, automatización y optimización de pro
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=jvamoreno97-star&background=1C1917&ring=FACC15&fire=EAB308&currStreakLabel=FACC15&sideLabels=FEF08A&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=D6D3D1&hide_border=true" alt="GitHub Streak" />
 </div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jvamoreno97-star&bg_color=1C1917&color=FEF08A&line=FACC15&point=EAB308&area=true&area_color=CA8A04&hide_border=true" width="100%" />
-</div>
