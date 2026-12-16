@@ -57,10 +57,11 @@ Combino mi experiencia en **diagnóstico, automatización y optimización de pro
 ### 📊 Estadísticas & Actividad en GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jvamoreno97-star&show_icons=true&bg_color=1C1917&title_color=FACC15&icon_color=EAB308&text_color=FEF9C3&include_all_commits=true&count_private=true&hide_border=true&hide_rank=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvamoreno97-star&layout=compact&bg_color=1C1917&title_color=FACC15&text_color=FEF9C3&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jvamoreno97-star&show_icons=true&bg_color=FFFBEB&border_color=FDE68A&title_color=B45309&icon_color=D97706&text_color=1C1917&include_all_commits=true&count_private=true&hide_rank=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvamoreno97-star&layout=compact&bg_color=FFFBEB&border_color=FDE68A&title_color=B45309&text_color=1C1917" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=jvamoreno97-star&background=1C1917&ring=FACC15&fire=EAB308&currStreakLabel=FACC15&sideLabels=FEF08A&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=D6D3D1&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=jvamoreno97-star&background=FFFBEB&border=FDE68A&ring=EAB308&fire=D97706&currStreakLabel=B45309&sideLabels=92400E&currStreakNum=1C1917&sideNums=1C1917&dates=78716C" alt="GitHub Streak" />
 </div>
+
