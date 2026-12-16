@@ -1,22 +1,36 @@
-<svg width="1000" height="210" viewBox="0 0 1000 210" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="yellowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FEF08A" />
-      <stop offset="50%" stop-color="#FACC15" />
-      <stop offset="100%" stop-color="#CA8A04" />
+    <linearGradient id="iceSlateGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EBF1F6"/>
+      <stop offset="100%" stop-color="#D6E1EC"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="50%" stop-color="#7E95A8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
   </defs>
-  <rect width="1000" height="210" rx="16" fill="url(#yellowGrad)" />
-  <circle cx="920" cy="40" r="95" fill="#FEF9C3" fill-opacity="0.35" />
-  <circle cx="80" cy="185" r="75" fill="#EAB308" fill-opacity="0.30" />
-  <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle"
-        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
-        font-size="38" font-weight="800" fill="#1C1917">
-    Julieth Vanessa Avendaño
+
+  <rect width="1200" height="300" rx="16" fill="url(#iceSlateGrad)"/>
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="14.5" stroke="url(#borderGrad)" stroke-width="3"/>
+
+  <!-- Círculos geométricos sutiles en tonos pizarra -->
+  <circle cx="1090" cy="65" r="130" fill="#7E95A8" fill-opacity="0.14"/>
+  <circle cx="120" cy="255" r="95" fill="#0F172A" fill-opacity="0.06"/>
+
+  <!-- Etiqueta superior tipo código -->
+  <text x="600" y="86" font-family="'SF Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" fill="#64748B" text-anchor="middle" letter-spacing="1.5">
+    &lt; Estudiante FULL-STACK &amp; OPTIMIZACIÓN DE PROCESOS /&gt;
   </text>
-  <text x="50%" y="68%" dominant-baseline="middle" text-anchor="middle"
-        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
-        font-size="18" font-weight="600" fill="#422006">
-    Desarrolladora en Formación | Ingeniería de Sistemas &amp; Procesos
+
+  <!-- Nombre principal en Poppins -->
+  <text x="600" y="146" font-family="'Poppins', 'Avenir Next', 'Segoe UI', Helvetica, sans-serif" font-size="48" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="-0.6">
+    Julieth Vanessa Avendaño Moreno
+  </text>
+
+  <!-- Subtítulo en Monospace -->
+  <text x="600" y="194" font-family="'SF Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="500" fill="#475569" text-anchor="middle" letter-spacing="0.3">
+    Ingeniería de Sistemas · ADSO - SENA
   </text>
 </svg>
