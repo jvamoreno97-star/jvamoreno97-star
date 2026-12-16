@@ -48,9 +48,9 @@ Combino mi experiencia en **diagnóstico, automatización y optimización de pro
 
 | Proyecto | Descripción | Stack Tecnológico | Repositorio |
 | :--- | :--- | :--- | :--- |
-| **📦 SIGI — Sistema Integral de Gestión de Inventarios** | Plataforma empresarial para control multi-bodega, trazabilidad de movimientos (Kardex), valuación y gestión de productos/terceros. | `Python` `Django REST` `React` `Vite` `Bootstrap` | [Backend](https://github.com/parraromerojulian36-ui/Inventario-3293804) · [Frontend](https://github.com/parraromerojulian36-ui/Adso_3293804_Frontend-Sigi) |
+| **📦 SIGI — Sistema Integral de Gestión de Inventarios** | Plataforma empresarial para control multi-bodega, trazabilidad de movimientos (Kardex), valuación y gestión de productos/terceros. | `Python` `Django REST` `React` `Vite` `Bootstrap` | [Backend](https://github.com/jvamoreno97-star/SIGI-Backend) · [Frontend](https://github.com/jvamoreno97-star/SIGI-Frontend) |
 | **🏋️ Gym Management API & Web** | Sistema para la administración de equipos, rutinas y registros de gimnasio mediante consumo de endpoints RESTful. | `Python` `Django REST` `React` `JavaScript` | [Ver Código](https://github.com/jvamoreno97-star/Gym) |
-| **📄 CV Web Interactivo & Responsive** | Portafolio y hoja de vida diseñada bajo enfoque *Mobile-First* con CSS Grid, Flexbox, modo oscuro automático y filtros dinámicos. | `HTML5` `CSS3` `TypeScript` | En desarrollo |
+| **🎓 Portafolio ADSO — SENA** | Evidencias, algoritmos y desarrollos web construidos durante la formación en Análisis y Desarrollo de Software. | `Python` `HTML5` `CSS3` `TypeScript` | [Ver Código](https://github.com/jvamoreno97-star/Portafolio-ADSO-SENA) |
 
 ---
 
