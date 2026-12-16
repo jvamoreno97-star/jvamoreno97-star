@@ -61,6 +61,6 @@ Combino mi experiencia en **diagnóstico, automatización y optimización de pro
 ### 🎀 Actividad de Contribuciones
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jvamoreno97-star/jvamoreno97-star/output/github-snake.svg?v=4" alt="Serpiente de contribuciones" width="100%" />
+  <img src="https://raw.githubusercontent.com/jvamoreno97-star/jvamoreno97-star/output/github-snake.svg?v=5" alt="Serpiente de contribuciones" width="100%" />
 </div>
 
