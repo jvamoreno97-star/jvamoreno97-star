@@ -48,27 +48,26 @@ Combino mi experiencia en **diagnóstico, automatización y optimización de pro
 
 | Proyecto | Descripción | Stack Tecnológico | Repositorio |
 | :--- | :--- | :--- | :--- |
-| **📦 SIGI — Sistema Integral de Gestión de Inventarios** | Plataforma empresarial para control multi-bodega, trazabilidad de movimientos (Kardex), valuación y gestión de productos/terceros[span_14](start_span)[span_14](end_span). | `Python` `Django REST` `React` `Vite` `Bootstrap` | [Backend](https://github.com/jvamoreno97-star/SIGI-Backend) · [Frontend](https://github.com/jvamoreno97-star/SIGI-Frontend) |
-| **🏋️ Gym Management API & Web** | Sistema para la administración de equipos, rutinas y registros de gimnasio mediante consumo de endpoints RESTful[span_15](start_span)[span_15](end_span). | `Python` `Django REST` `React` `JavaScript` | [Ver Código](https://github.com/jvamoreno97-star/Gym) |
-| **🎓 Portafolio ADSO — SENA** | Evidencias, algoritmos y desarrollos web construidos durante la formación en Análisis y Desarrollo de Software[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span). | `Python` `HTML5` `CSS3` `TypeScript` | [Ver Código](https://github.com/jvamoreno97-star/Portafolio-ADSO-SENA) |
+| **📦 SIGI — Sistema Integral de Gestión de Inventarios** | Plataforma empresarial para control multi-bodega, trazabilidad de movimientos (Kardex), valuación y gestión de productos/terceros. | `Python` `Django REST` `React` `Vite` `Bootstrap` | [Backend](https://github.com/jvamoreno97-star/SIGI-Backend) · [Frontend](https://github.com/jvamoreno97-star/SIGI-Frontend) |
+| **🏋️ Gym Management API & Web** | Sistema para la administración de equipos, rutinas y registros de gimnasio mediante consumo de endpoints RESTful. | `Python` `Django REST` `React` `JavaScript` | [Ver Código](https://github.com/jvamoreno97-star/Gym) |
+| **🎓 Portafolio ADSO — SENA** | Evidencias, algoritmos y desarrollos web construidos durante la formación en Análisis y Desarrollo de Software. | `Python` `HTML5` `CSS3` `TypeScript` | [Ver Código](https://github.com/jvamoreno97-star/Portafolio-ADSO-SENA) |
 
 ---
 
 ### 📊 Estadísticas & Actividad en GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jvamoreno97-star&show_icons=true&bg_color=FFFBEB&border_color=FDE68A&title_color=B45309&icon_color=D97706&text_color=1C1917&include_all_commits=true&count_private=true&hide_rank=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jvamoreno97-star&show_icons=true&bg_color=FFFBEB&border_color=FDE68A&title_color=B45309&icon_color=D97706&text_color=1C1917&count_private=true&hide_rank=true" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvamoreno97-star&layout=compact&bg_color=FFFBEB&border_color=FDE68A&title_color=B45309&text_color=1C1917" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=jvamoreno97-star&background=FFFBEB&border=FDE68A&ring=EAB308&fire=D97706&currStreakLabel=B45309&sideLabels=92400E&currStreakNum=1C1917&sideNums=1C1917&dates=78716C" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=jvamoreno97-star&background=FFFBEB&border_color=FDE68A&ring=EAB308&fire=D97706&currStreakLabel=B45309&sideLabels=92400E&currStreakNum=1C1917&sideNums=1C1917&dates=78716C" alt="GitHub Streak" />
 </div>
-
 
 ### 🐍 Actividad de Contribuciones
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jvamoreno97-star/jvamoreno97-star/output/github-snake.svg" alt="Serpiente de contribuciones" width="100%" />
+  <img src="https://raw.githubusercontent.com/jvamoreno97-star/jvamoreno97-star/output/github-snake.svg?v=1" alt="Serpiente de contribuciones" width="100%" />
 </div>
 
