@@ -1,16 +1,13 @@
-<div align="center">
-  <img src="./banner.svg" alt="Banner Julieth Vanessa Avendaño" width="100%" />
-</div>
-
 <p align="center">
   <a href="mailto:jvamoreno97@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-jvamoreno97%40gmail.com-DB2777?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=FCE7F3" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-jvamoreno97%40gmail.com-DB2777?style=for-the-badge&logo=gmail&logoColor=DB2777&labelColor=FCE7F3" alt="Gmail" />
   </a>
   <a href="https://github.com/jvamoreno97-star">
-    <img src="https://img.shields.io/badge/GitHub-jvamoreno97--star-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=EBF1F6" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-jvamoreno97--star-0F172A?style=for-the-badge&logo=github&logoColor=0F172A&labelColor=EBF1F6" alt="GitHub" />
   </a>
   <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Colombia-475569?style=for-the-badge&labelColor=FCE7F3" alt="Colombia" />
 </p>
+
 
 ---
 
@@ -38,7 +35,7 @@ Combino mi experiencia en **diagnóstico, automatización y optimización de pro
 #### 🎀 Gestión Empresarial, Procesos & Metodologías
 <p>
   <img src="https://img.shields.io/badge/ERP-SAP%20%7C%20Siigo%20%7C%20Helisa%20%7C%20Xubio-0F172A?style=flat-square&labelColor=FCE7F3" />
-  <img src="https://img.shields.io/badge/Metodolog%C3%ADas-Scrum%20%7C%20Jira-DB2777?style=flat-square&logo=jira&logoColor=FFFFFF&labelColor=EBF1F6" />
+  <img src="https://img.shields.io/badge/Metodolog%C3%ADas-Scrum%20%7C%20Jira-DB2777?style=flat-square&logo=jira&logoColor=0F172A&labelColor=EBF1F6" />
   <img src="https://img.shields.io/badge/Modelado-MER%20%7C%20Diagramas%20de%20Flujo-475569?style=flat-square&labelColor=FCE7F3" />
 </p>
 
@@ -68,5 +65,6 @@ Combino mi experiencia en **diagnóstico, automatización y optimización de pro
 ### 🎀 Actividad de Contribuciones
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jvamoreno97-star/jvamoreno97-star/output/github-snake.svg?v=3" alt="Serpiente de contribuciones" width="100%" />
+  <img src="https://raw.githubusercontent.com/jvamoreno97-star/jvamoreno97-star/output/github-snake.svg?v=4" alt="Serpiente de contribuciones" width="100%" />
 </div>
+
