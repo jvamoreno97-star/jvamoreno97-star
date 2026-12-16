@@ -6,6 +6,9 @@
     <img src="https://img.shields.io/badge/GitHub-jvamoreno97--star-0F172A?style=for-the-badge&logo=github&logoColor=0F172A&labelColor=EBF1F6" alt="GitHub" />
   </a>
   <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Colombia-475569?style=for-the-badge&labelColor=FCE7F3" alt="Colombia" />
+  <a href="https://wa.me/573014977814">
+  <img src="https://img.shields.io/badge/WhatsApp-Contactar-DB2777?style=for-the-badge&logo=whatsapp&logoColor=0F172A&labelColor=FCE7F3" alt="WhatsApp" />
+</a>
 </p>
 
 
