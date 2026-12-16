@@ -65,3 +65,10 @@ Combino mi experiencia en **diagnóstico, automatización y optimización de pro
   <img src="https://streak-stats.demolab.com?user=jvamoreno97-star&background=FFFBEB&border=FDE68A&ring=EAB308&fire=D97706&currStreakLabel=B45309&sideLabels=92400E&currStreakNum=1C1917&sideNums=1C1917&dates=78716C" alt="GitHub Streak" />
 </div>
 
+
+### 🐍 Actividad de Contribuciones
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/jvamoreno97-star/jvamoreno97-star/output/github-snake.svg" alt="Serpiente de contribuciones" width="100%" />
+</div>
+
