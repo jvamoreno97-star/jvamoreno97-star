@@ -16,13 +16,13 @@
 
 ### 👋 Sobre mí
 
-¡Hola! Soy **Julieth Vanessa Avendaño Moreno**, Administradora de Empresas y Especialista en Gerencia Estratégica, actualmente cursando **Ingeniería de Sistemas** y **Análisis y Desarrollo de Software (ADSO - SENA)**.
+¡Hola! Soy **Julieth Vanessa Avendaño Moreno**, Administradora de Empresas y Especialista en Gerencia Estratégica, actualmente cursando **Ingeniería de Sistemas** y **Análisis y Desarrollo de Software (ADSO - SENA)**[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span).
 
-Combino mi experiencia en **diagnóstico, automatización y optimización de procesos empresariales** con el desarrollo de aplicaciones web. Me apasiona construir software que resuelva problemas operativos reales, conectando arquitecturas backend robustas con interfaces limpias y responsivas.
+Combino mi experiencia en **diagnóstico, automatización y optimización de procesos empresariales** con el desarrollo de aplicaciones web Full-Stack[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span). Me apasiona construir software que resuelva problemas operativos reales, conectando arquitecturas backend robustas con interfaces limpias y responsivas[span_8](start_span)[span_8](end_span).
 
-- 🔭 Actualmente desarrollando **SIGI** (Sistema Integral de Gestión de Inventarios) y plataformas de gestión con **Django REST Framework + React**.
-- 🌱 Profundizando en **TypeScript**, arquitectura de APIs REST, diseño UI/UX responsivo y modelado de bases de datos relacionales.
-- 💡 Experiencia previa liderando procesos administrativos, contables y de optimización operativa con **SAP, Siigo, Helisa y Xubio**.
+- 🔭 Actualmente desarrollando **SIGI** (Sistema Integral de Gestión de Inventarios) y plataformas de gestión con **Django REST Framework + React**[span_9](start_span)[span_9](end_span).
+- 🌱 Profundizando en **TypeScript**, arquitectura de APIs REST, diseño UI/UX responsivo y modelado de bases de datos relacionales[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span).
+- 💡 Experiencia previa liderando procesos administrativos, contables y de optimización operativa con **SAP, Siigo, Helisa y Xubio**[span_12](start_span)[span_12](end_span)[span_13](start_span)[span_13](end_span).
 
 ---
 
@@ -48,24 +48,22 @@ Combino mi experiencia en **diagnóstico, automatización y optimización de pro
 
 | Proyecto | Descripción | Stack Tecnológico | Repositorio |
 | :--- | :--- | :--- | :--- |
-| **📦 SIGI — Sistema Integral de Gestión de Inventarios** | Plataforma empresarial para control multi-bodega, trazabilidad de movimientos (Kardex), valuación y gestión de productos/terceros. | `Python` `Django REST` `React` `Vite` `Bootstrap` | [Backend](https://github.com/jvamoreno97-star/SIGI-Backend) · [Frontend](https://github.com/jvamoreno97-star/SIGI-Frontend) |
-| **🏋️ Gym Management API & Web** | Sistema para la administración de equipos, rutinas y registros de gimnasio mediante consumo de endpoints RESTful. | `Python` `Django REST` `React` `JavaScript` | [Ver Código](https://github.com/jvamoreno97-star/Gym) |
-| **🎓 Portafolio ADSO — SENA** | Evidencias, algoritmos y desarrollos web construidos durante la formación en Análisis y Desarrollo de Software. | `Python` `HTML5` `CSS3` `TypeScript` | [Ver Código](https://github.com/jvamoreno97-star/Portafolio-ADSO-SENA) |
+| **📦 SIGI — Sistema Integral de Gestión de Inventarios** | Plataforma empresarial para control multi-bodega, trazabilidad de movimientos (Kardex), valuación y gestión de productos/terceros[span_14](start_span)[span_14](end_span). | `Python` `Django REST` `React` `Vite` `Bootstrap` | [Backend](https://github.com/jvamoreno97-star/SIGI-Backend) · [Frontend](https://github.com/jvamoreno97-star/SIGI-Frontend) |
+| **🏋️ Gym Management API & Web** | Sistema para la administración de equipos, rutinas y registros de gimnasio mediante consumo de endpoints RESTful[span_15](start_span)[span_15](end_span). | `Python` `Django REST` `React` `JavaScript` | [Ver Código](https://github.com/jvamoreno97-star/Gym) |
+| **🎓 Portafolio ADSO — SENA** | Evidencias, algoritmos y desarrollos web construidos durante la formación en Análisis y Desarrollo de Software[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span). | `Python` `HTML5` `CSS3` `TypeScript` | [Ver Código](https://github.com/jvamoreno97-star/Portafolio-ADSO-SENA) |
 
 ---
 
-### 📊 Estadísticas de GitHub
+### 📊 Estadísticas & Actividad en GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jvamoreno97-star&show_icons=true&bg_color=1C1917&title_color=FACC15&icon_color=EAB308&text_color=FEF9C3&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jvamoreno97-star&show_icons=true&bg_color=1C1917&title_color=FACC15&icon_color=EAB308&text_color=FEF9C3&include_all_commits=true&count_private=true&hide_border=true&hide_rank=true" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvamoreno97-star&layout=compact&bg_color=1C1917&title_color=FACC15&text_color=FEF9C3&hide_border=true" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=jvamoreno97-star&background=1C1917&ring=FACC15&fire=EAB308&currStreakLabel=FACC15&sideLabels=FEF08A&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=D6D3D1&hide_border=true" alt="GitHub Streak" />
 </div>
-
-### 📈 Actividad de Contribuciones
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=jvamoreno97-star&bg_color=1C1917&color=FEF08A&line=FACC15&point=EAB308&area=true&area_color=CA8A04&hide_border=true" width="100%" />
